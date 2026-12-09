@@ -43,12 +43,14 @@ Vineyard Risk Layer
       - Moderate Risk
       - High Risk
       - Extreme Risk
+        
 Risk Acreage Summary Table
   - Summarizes vineyard acreage by risk class
+
 Priority Irrigation Monitoring Zones
   - Identifies vineyard areas classified as the highest stress-risk category for focused monitoring and management.
 
-ArcPy Automation
+# ArcPy Automation
 This repository includes an ArcPy automation that recreates the complete workflow from input datasets through final outputs.
 
 Automation products include:
