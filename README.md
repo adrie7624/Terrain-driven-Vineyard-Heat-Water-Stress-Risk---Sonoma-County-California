@@ -87,5 +87,7 @@ Automation products include:
 
 # Author
 Adrie Hippard
+
 M.S. Geography & Environmental Sustainability (Geospatial Technologies)
+
 University of Oklahoma
